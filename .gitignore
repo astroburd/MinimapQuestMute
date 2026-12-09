@@ -1,0 +1,13 @@
+# Windows junk
+Thumbs.db
+desktop.ini
+
+# macOS junk
+.DS_Store
+
+# Editor folders
+.vscode/
+.idea/
+
+# Release zips are built separately and uploaded to CurseForge
+*.zip

@@ -1,0 +1,11 @@
+<Bindings>
+	<!--
+		Adds a "Hold to hide minimap quest info" entry in its own
+		"Minimap Quest Mute" section under Options > Keybindings.
+		runOnUp="true" makes the game run this both when the key goes down and when
+		it comes back up, and tells us which one through the "keystate" variable.
+	-->
+	<Binding name="MINIMAPQUESTMUTE_HOLD" category="Minimap Quest Mute" runOnUp="true">
+		MinimapQuestMute_OnBinding(keystate)
+	</Binding>
+</Bindings>

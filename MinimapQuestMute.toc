@@ -1,0 +1,10 @@
+## Interface: 16001
+## Title: Minimap Quest Mute
+## Notes: Hold a key while hovering the minimap to hide quest objectives, so you only see gathering nodes and other blips.
+## Author: AstroBurd
+## Version: 1.0.0
+## Category: Map & Minimap
+## X-License: MIT
+## SavedVariables: MinimapQuestMuteDB
+
+MinimapQuestMute.lua
